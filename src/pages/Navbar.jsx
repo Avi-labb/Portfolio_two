@@ -76,7 +76,6 @@ const Navbar = ({mode,modeHandler}) => {
                                 ${mode ? "hover:bg-white hover:text-black":"hover:bg-black hover:text-white" }
                                   transition-all duration-300`}
                                     onMouseOver={() => setopen(prev => !prev)}
-
                                 >More
                                     <ChevronDown
                                         className={`transition-transform duration-300 ${open ? "rotate-180" : ""}`}
@@ -85,9 +84,6 @@ const Navbar = ({mode,modeHandler}) => {
                                         size={20}
                                         strokeWidth={0.8} />
                                 </h1>
-
-
-
                                 <div>
                                     {open && (
 
